@@ -1,0 +1,331 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+:root{
+    --brown: #582707;
+    --orange: #FFB20F;
+    --light: #fff;
+    --dark: #111;
+    --light-gray: #e9e9e9;
+}
+
+html, body{
+    overflow-x: hidden;
+}
+
+header{
+    width: 100%;
+    height: auto;
+    background-color: var(--brown);
+}
+
+header nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px 10px 30px;
+    position: fixed;
+    background-color: var(--brown);
+}
+
+header nav .logo{
+    font-size: 24px;
+    color: var(--orange);
+    font-weight: bold;
+}
+
+header nav .menu-bar{
+    color: var(--orange);
+    margin-right: -200px;
+    font-size: 20px;
+    display: none;
+}
+
+header nav .nav-elements ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    color: var(--light);
+}
+
+header nav .nav-elements ul li{
+    font-size: 18px;
+    margin-right: 3rem;
+}
+header nav .nav-elements ul li:hover{
+    color: var(--orange);
+}
+
+/* navbar completed. */
+
+header .banner {
+    margin-top: 60px;
+}
+header .banner  .banner-left{
+    padding: 180px 50px;
+}
+
+header .banner  .banner-left h4{
+    font-size: 24px;
+    color: var(--orange);
+}
+
+header .banner  .banner-left h2{
+    font-size: 30px;
+    font-weight: bold;
+    color: var(--light);
+}
+
+header .banner  .banner-left p{
+    font-size: 16px;
+    color: var(--light);
+}
+
+header .banner  .banner-left .btn{
+    margin-top: 30px;
+    background-color: var(--orange);
+    font-size: 16px;
+    font-weight: bold;
+    border: 1px solid var(--orange);
+}
+
+header .banner  .banner-left .btn:hover{
+    background-color: #582707;
+    color: var(--light);
+}
+
+header .banner  .banner-right{
+    padding: 70px;
+    text-align: center;
+    line-height: 400px;
+}
+
+/* header completed. */
+
+.about {
+    padding: 50px;
+}
+
+.heading{
+    text-align: center;
+    padding: 20px 1px;
+   
+}
+
+.heading .title{
+    display: inline-block; /* so the border only applies to text width */
+    padding-bottom: 5px;   /* space between text and line */
+    border-bottom: 4px solid var(--orange);
+     font-weight: bold;
+}
+
+
+.about .left-photo {
+    text-align: center;
+}
+
+.about .left-photo img{
+    border-radius: 50%;
+    border: 3px solid var(--brown);
+    cursor: pointer;
+}
+
+.about .right-section{
+    padding: 50px 20px;
+}
+
+.about .right-section p{
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+
+.about .right-section .icons-elements{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.about .right-section .icons-elements i{
+    font-size: 25px;
+    color: var(--brown);
+    margin: 20px;
+}
+
+.about .right-section .icons-elements  i:hover{
+    color: var(--orange);
+}
+
+/* About Section completed. */
+
+.menu{
+    padding: 30px 10px;
+    background-color: var(--dark);
+}
+
+.heading-center{
+    text-align: center;
+    color: var(--light);
+    font-weight: bold;
+    padding: 20px 2px;
+}
+
+.heading-center h4{
+    display: inline-block;
+    padding-bottom: 5px;
+    border-bottom: 3px solid var(--orange);
+}
+
+.menu-card .card{
+    background: transparent;
+    padding: 10px;
+}
+
+
+.menu-card .card .card-body{
+    text-align: center;
+    color: var(--light);
+}
+
+/* menu section completed. */
+
+.testimonials{
+    padding: 30px 10px;
+    background-color: var(--light-gray);
+}
+
+.testimonials .container .heading-center{
+    text-align: center;
+    color: var(--dark);
+    font-weight: bold;
+    padding: 20px 2px;
+}
+
+.testimonials .heading-center h4{
+    display: inline-block;
+    padding-bottom: 5px;
+    border-bottom: 3px solid var(--orange);
+}
+
+/* Testimonial section completed. */
+
+.gallery {
+    padding: 50px 20px;
+}
+
+.gallery .container .heading-center{
+    color: var(--dark);
+}
+
+/* Cgaller section completed. */
+.contact{
+    padding: 50px 20px;
+    background-color: var(--light-gray);
+}
+
+.contact .media-section .media-link{
+    display: flex;
+    align-items: center;
+}
+
+.contact .media-section .media-link a i{
+    font-size: 20px;
+    color: var(--brown);
+}
+.contact .media-section .media-link p{
+    font-size: 18px;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+.contact .right-section-contact input::placeholder{
+    color: var(--brown);
+}
+
+.contact .right-section-contact input{
+    color: var(--brown);
+    margin-top: 15px;
+    border: 1px solid var(--brown);
+}
+
+.contact .right-section-contact textarea{
+    width: 100%;
+    margin-top: 15px;
+    padding: 8px;
+    color: var(--brown);
+    border-radius: 10px;
+}
+
+.contact .right-section-contact textarea::placeholder{
+    color: var(--brown);
+}
+
+.contact .right-section-contact .btn{
+    background-color: var(--brown);
+    color: var(--light);
+    border: 1px solid var(--brown);
+}
+
+.contact .right-section-contact .btn:hover{
+    background-color: transparent;
+    color: var(--brown);
+    border: 1px solid var(--brown);
+}
+
+/* Contact Section completed. */
+
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: var(--brown);
+    color: var(--light);
+}
+
+footer .media{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+footer .media a{
+    color: var(--light);
+    margin-left: 10px;
+}
+
+
+
+@media only screen and (max-width: 775px){
+    header .banner  .banner-left{
+    padding: 50px 10px;
+ }
+
+    header nav .menu-bar{
+    color: var(--orange);
+    font-size: 20px;
+    display: block;
+ }
+
+ header nav .nav-elements ul{
+    display: none;
+ }
+
+ .about .right-section{
+    padding: 20px 20px;
+}
+
+.about {
+    padding: 20px;
+}
+
+}
+
+
+

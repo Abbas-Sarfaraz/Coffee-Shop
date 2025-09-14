@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop</title>
+    <!------CSS Link------>
+    <link rel="stylesheet" href="style.css">
+    <!-----CSS Bootstrap Link------>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <!-----Font Awesome Link------>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"/>
+    
+</head>
+<body>
+    
+    <header>
+
+        <nav class="fixed-top">
+            <div class="logo">
+                <a href="#" class="page-link">Coffee-Hub</a>
+            </div>
+
+            <div class="menu-bar">
+                <a href="#" class="page-link"><i class="fa-solid fa-bars"></i></a>
+            </div>
+
+            <div class="nav-elements">
+                <ul>
+                    <li><a href="#" class="page-link">Home</a></li>
+                    <li><a href="#about" class="page-link">About</a></li>
+                    <li><a href="#menu" class="page-link">Menu</a></li>
+                    <li><a href="#testimonials" class="page-link">Testimonials</a></li>
+                    <li><a href="#gallery" class="page-link">Gallery</a></li>
+                    <li><a href="#contact" class="page-link">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+<!--Navbar completed.-->
+
+<div class="banner">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 col-12 banner-left">
+                <h4>Your Everyday Coffee Spot</h4>
+                <h2>Welcome to Coffee Hub</h2>
+                <p>At Coffee Hub, we believe every cup tells a story. From freshly roasted beans to cozy spaces, we bring you the perfect place to relax, connect, and enjoy your favorite brew. Whether it’s your morning pick-me-up or an evening chill, we’ve got the coffee made just for you.</p>
+
+                <a href="" class="btn">Order Now</a>
+            </div>
+
+            <div class="col-md-6 col-12 banner-right">
+                <img src="images/coffee-home.webp" alt="coffee-banner-photo" class="img-fluid">
+            </div>
+
+
+
+
+        </div>
+    </div>
+</div>
+
+
+    </header>
+
+    <!---Header section completed.-->
+
+    <section class="about" id="about">
+        <div class="container">
+            
+            <div class="row">
+
+                <div class="col-md-4 col-12 left-photo">
+                    <img src="images/about-photo.jpg" alt="about-photo" class="img-fluid w-100">
+                </div>
+
+                <div class="col-md-8 col-12 right-section">
+                    <div class="heading">
+                        <h4 class="title">ABOUT US</h4>
+                        <p>We are passionate about delivering the finest coffee experience, from ethically sourced beans to expertly crafted brews. Every cup is made with precision and care, bringing out rich flavors that inspire connection, comfort, and creativity. Our goal is to serve not just coffee, but moments worth savoring.</p>
+
+                        <div class="icons-elements">
+                            <a href="#" class="page-link"><i class="fa-brands fa-square-facebook"></i></a>
+                            <a href="#" class="page-link"><i class="fa-brands fa-square-instagram"></i></a>
+                            <a href="#" class="page-link"><i class="fa-brands fa-linkedin"></i></a>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!----About Section completed.-->
+
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="heading-center">
+                <h4>OUR MENU</h4>
+            </div>
+            <div class="row g-1">
+
+                <div class="col-md-4 col-12 menu-card">
+                    <div class="card">
+                        <img src="images/breawed tea.png" alt="breawed tea img" class="img-fluid">
+                        <div class="card-body">
+                            <h5 class="card-title">Brewed Tea</h5>
+                            <p>Refreshing blends brewed with natural flavors.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-12 menu-card">
+                    <div class="card">
+                        <img src="images/cold-drink.png" alt="breawed tea img" class="img-fluid">
+                        <div class="card-body">
+                            <h5 class="card-title">Cold Drinks</h5>
+                            <p>Iced coffees, chilled teas, and refreshing coolers for every mood.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-12 menu-card">
+                    <div class="card">
+                        <img src="images/chocolate-biscuit.png" alt="breawed tea img" class="img-fluid">
+                        <div class="card-body">
+                            <h5 class="card-title">Chocolate Biscuits</h5>
+                            <p>Deliciously crisp biscuits coated in rich chocolate.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!----Menu Section completed.-->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="heading-center">
+                <h4>TESTIMONIALS</h4>
+            </div>
+            <div class="row">
+
+<div id="testimonialCarousel" class="carousel slide" data-bs-ride="false">
+  <!-- Dots -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+  </div>
+
+  <div class="carousel-inner">
+    <!-- Slide 1 -->
+    <div class="carousel-item active">
+      <div class="row g-3 justify-content-center">
+        <div class="col-md-4 col-12">
+          <div class="card text-center p-3 h-100">
+            <img src="images/test-1.jpg" class="rounded-circle mx-auto d-block" width="96" height="96" style="object-fit:cover;" alt="Person 1">
+            <h6 class="mt-3 mb-1">Ayesha Gul</h6>
+            <p class="mb-0">“Great service, I really enjoyed the coffee!”</p>
+          </div>
+        </div>
+        <div class="col-md-4 d-none d-md-block">
+          <div class="card text-center p-3 h-100">
+            <img src="images/test-2.jpg" class="rounded-circle mx-auto d-block" width="96" height="96" style="object-fit:cover;" alt="Person 2">
+            <h6 class="mt-3 mb-1">Yousaf Khan</h6>
+            <p class="mb-0">“Amazing quality and super friendly staff!”</p>
+          </div>
+        </div>
+        <div class="col-md-4 d-none d-md-block">
+          <div class="card text-center p-3 h-100">
+            <img src="images/test-3.jpg" class="rounded-circle mx-auto d-block" width="96" height="96" style="object-fit:cover;" alt="Person 3">
+            <h6 class="mt-3 mb-1">Ali Raza</h6>
+            <p class="mb-0">“One of the best experiences, highly recommended.”</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="carousel-item">
+      <div class="row g-3 justify-content-center">
+        <div class="col-md-4 col-12">
+          <div class="card text-center p-3 h-100">
+            <img src="images/test-4.jpg" class="rounded-circle mx-auto d-block" width="96" height="96" style="object-fit:cover;" alt="Person 4">
+            <h6 class="mt-3 mb-1">Sarah Khan</h6>
+            <p class="mb-0">“Really professional and great support team.”</p>
+          </div>
+        </div>
+        <div class="col-md-4 d-none d-md-block">
+          <div class="card text-center p-3 h-100">
+            <img src="images/test-5.jpg" class="rounded-circle mx-auto d-block" width="96" height="96" style="object-fit:cover;" alt="Person 5">
+            <h6 class="mt-3 mb-1">Michel</h6>
+            <p class="mb-0">“Loved the whole process, will come back again!”</p>
+          </div>
+        </div>
+        <div class="col-md-4 d-none d-md-block">
+          <div class="card text-center p-3 h-100">
+            <img src="images/test-1.jpg" class="rounded-circle mx-auto d-block" width="96" height="96" style="object-fit:cover;" alt="Person 6">
+            <h6 class="mt-3 mb-1">Sophia Ali</h6>
+            <p class="mb-0">“Excellent experience, I recommend it to everyone.”</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Prev/Next buttons -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+
+            </div>
+           
+            </div>
+        </div>
+    </section>
+
+  <!---Testimonial section completed.-->
+
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="heading-center">
+                <h4>GALLERY</h4>
+            </div>
+
+            <div class="row g-4">
+
+              <div class="col-md-3 col-12">
+                <img src="images/1.jpg" alt="1 img" class="img-fluid">
+              </div>
+
+              <div class="col-md-3 col-12">
+                <img src="images/2.jpg" alt="1 img" class="img-fluid">
+              </div>
+
+              <div class="col-md-3 col-12">
+                <img src="images/3.jpg" alt="1 img" class="img-fluid">
+              </div>
+
+              <div class="col-md-3 col-12">
+                <img src="images/4.jpg" alt="1 img" class="img-fluid">
+              </div>
+
+              <div class="col-md-3 col-12">
+                <img src="images/5.jpg" alt="1 img" class="img-fluid">
+              </div>
+
+              <div class="col-md-3 col-12">
+                <img src="images/6.jpg" alt="1 img" class="img-fluid">
+              </div>
+
+              <div class="col-md-3 col-12">
+                <img src="images/7.jpg" alt="1 img" class="img-fluid">
+              </div>
+
+              <div class="col-md-3 col-12">
+                <img src="images/8.jpg" alt="1 img" class="img-fluid">
+              </div>
+
+
+
+            </div>
+
+    </div>
+  </section>
+
+  <!----Gallery section completed.-->
+
+  <section class="contact" id="contact">
+    <div class="container">
+
+      <div class="heading-center text-dark">
+                <h4>CONTACT US</h4>
+            </div>
+            <div class="row">
+
+              <div class="col-md-6 col-12 media-section">
+
+                <div class="media-link">
+                  <a href="" class="page-link"> <i class="fa-solid fa-location-dot"></i> </a>
+                  <p>123, street No 123</p>
+                </div>
+
+                <div class="media-link">
+                  <a href="" class="page-link"> <i class="fa-solid fa-envelope"></i> </a>
+                  <p>abc@gmail.com</p>
+                </div>
+
+                 <div class="media-link">
+                  <a href="" class="page-link"> <i class="fa-solid fa-phone"></i> </a>
+                  <p>0300-0000000</p>
+                </div>
+
+                 <div class="media-link">
+                  <a href="" class="page-link"> <i class="fa-brands fa-square-whatsapp"></i> </a>
+                  <p>0333-3333333</p>
+                </div>
+
+                 <div class="media-link">
+                  <a href="" class="page-link"> <i class="fa-brands fa-linkedin"></i> </a>
+                  <p>likedin.com/in/coffee-hub</p>
+                </div>
+
+                 <div class="media-link">
+                  <a href="" class="page-link"> <i class="fa-solid fa-globe"></i> </a>
+                  <p>www.coffee-hub.com</p>
+                </div>
+
+                
+
+               
+
+              </div>
+            
+
+            <div class="col-md-6 col-12 right-section-contact">
+              <div class="row">
+
+                <div class="col-md-12 col-12">
+                  <input type="email" name="email" id="text" class="form-control" placeholder="Full Name">
+                </div>
+
+                <div class="col-md-12 col-12">
+                  <input type="email" name="email" id="email" class="form-control" placeholder="Email Address">
+                </div>
+
+                <div class="col-md-12 col-12">
+                  <input type="password" name="email" id="email" class="form-control" placeholder="Password">
+                </div>
+
+                <div class="col-md-12 col-12">
+                  <textarea name="message" id="message" placeholder="Message" rows="3"></textarea>
+                </div>
+
+                  <div class="col-12">
+                      <a href="#" class="page-link"> <button type="submit" class="btn">Send</button> </a>
+                  </div>
+               
+
+
+              </div>
+            </div>
+
+</div>
+    </div>
+  </section>
+<!----Contact Section completed.---->
+
+<footer>
+
+  <div class="copyright">
+    <a href="#" class="page-link"> &copy; coffee-hub </a>
+  </div>
+
+  <div class="media">
+    <a href="#" class="page-link"> <i class="fa-brands fa-facebook"></i> </a>
+    <a href="#" class="page-link"> <i class="fa-brands fa-square-instagram"></i> </a>
+    <a href="#" class="page-link"> <i class="fa-brands fa-linkedin"></i></a>
+  </div>
+
+  <div class="privacy">
+    <a href="#" class="page-link">Privacy-Policy</a>
+  </div>
+</footer>
+
+
+
+
+
+    <!-----Bootstrap JS Link----->
+    <script src="bootstrap.min.js"> </script>
+</body>
+</html>
